@@ -2,6 +2,8 @@
 
 [English](README.md) | [简体中文](README_ZH_CN.md)
 
+> **声明：** 该项目不是 OpenCode 团队官方开发，且不存在隶属关系。
+
 一个用于 OpenCode TUI 输入框底栏的鼠标滑条。它把当前模型支持的变体（例如
 `low`、`medium`、`high` 等思维强度档位）渲染成一排可点击的方块，让你无需离开
 输入框即可切换强度。

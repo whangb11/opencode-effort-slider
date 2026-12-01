@@ -2,6 +2,9 @@
 
 [English](README.md) | [简体中文](README_ZH_CN.md)
 
+> **Disclaimer:** This project is not built by the OpenCode team and is not
+> affiliated with OpenCode team in any way.
+
 A mouse-driven slider for the OpenCode TUI prompt footer. It turns the selected
 model's variants, such as reasoning effort levels `low`, `medium`, and `high`,
 into a row of clickable blocks so you can change effort without leaving the
