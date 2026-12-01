@@ -12,6 +12,8 @@
 ▰▰▰▱ high
 ```
 
+<img width="562" height="266" alt="Here should be a preview image." src="https://github.com/user-attachments/assets/d9f48144-a510-4bc0-b689-d66ec41b56f0" />
+
 每个档位对应一个方块。从第一个方块到当前档位的方块均为填充状态，当前档位的名称
 显示在右侧。
 
