@@ -14,6 +14,8 @@ prompt.
 ▰▰▰▱ high
 ```
 
+<img width="562" height="266" alt="Here should be a preview image." src="https://github.com/user-attachments/assets/d9f48144-a510-4bc0-b689-d66ec41b56f0" />
+
 Each stop gets one block. Blocks up to and including the active stop are
 filled, and the active stop's label is shown to the right.
 
